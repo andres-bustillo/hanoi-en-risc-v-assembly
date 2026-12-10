@@ -1,1 +1,1 @@
-![aja](https://klipy.com/gifs/aang-previous-avatars)
+!(https://klipy.com/gifs/aang-previous-avatars)
